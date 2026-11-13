@@ -1,0 +1,10 @@
+{
+  "format": "weepro-update-v1",
+  "version": "1.2.0-beta.8",
+  "released": "2026-11-12",
+  "page": null,
+  "note": "1.2.0 테스트판입니다.",
+  "minSafe": null,
+  "recall": [],
+  "sig": "EAKL6nP9OwfNTLQXCRx15ZLZpGy1rk1luIDFGU0OGIJXpj9OzAQSBHID70q5AE231uXX6-MCX1j62OBr9TO-DA"
+}
