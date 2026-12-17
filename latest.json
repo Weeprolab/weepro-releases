@@ -1,10 +1,12 @@
 {
-  "format": "weepro-update-v1",
-  "version": "1.2.0-beta.8",
-  "released": "2026-11-12",
-  "page": null,
-  "note": "1.2.0 테스트판입니다.",
+  "format": "weepro-update-v2",
+  "version": "1.2.9",
+  "released": "2026-12-17",
+  "page": "https://rapo.kr/community/weepro/80b11949-948d-4968-867a-fb679682ce2b",
+  "note": "위니 답이 더 정확해졌고, 작은 화면과 키보드로 쓰기 편해졌어요. 백업을 되살릴 때 안내도 더 자세해졌어요.",
   "minSafe": null,
   "recall": [],
-  "sig": "EAKL6nP9OwfNTLQXCRx15ZLZpGy1rk1luIDFGU0OGIJXpj9OzAQSBHID70q5AE231uXX6-MCX1j62OBr9TO-DA"
+  "expires": "2027-06-15",
+  "installerSha256": "68016890ad62c5a7f65a7468094e830f58cb2dc0a853080146c1afbafddad2fb",
+  "sig": "iFfdwR60b9D2qek7P9HvE2_2YI62YZEBe97F7c86il_F1cNjm7Xi2hJcsLl6CkOCj9dnXEH6Kfb7O13v9xwXCg"
 }
